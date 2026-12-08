@@ -1,0 +1,298 @@
+{
+ "created": "2026-12-09T00:33:23+0700",
+ "engine": "llama.cpp version: 1.1.1-dev (build 13077, commit 9b2d8001a) built with Clang 22.1.8 for Windows x86_64",
+ "machine": {
+  "os": "Windows 11",
+  "arch": "AMD64",
+  "python": "3.12.10",
+  "chip": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD"
+ },
+ "model": "Qwen3-0.6B-Q8_0.gguf",
+ "slo": {
+  "ttft_p95_s": 2.0,
+  "itl_s": 0.1
+ },
+ "load": {
+  "kind": "open-loop poisson",
+  "burstiness": 1.0,
+  "n_per_rate": 1,
+  "n_predict": 32,
+  "ignore_eos": true,
+  "prefix": "shared",
+  "seed": 22
+ },
+ "rates": [
+  0.01,
+  0.02,
+  0.04,
+  0.08
+ ],
+ "curves": [
+  {
+   "np": 1,
+   "ctx": 4096,
+   "argv": [
+    "D:\\Coding\\AI20K\\K5-L3L4-Track2-DAY22-hulk0609-Model-Serving\\runtime\\llama-cpu\\llama-server.EXE",
+    "-m",
+    "models/Qwen3-0.6B-Q8_0.gguf",
+    "-c",
+    "4096",
+    "-np",
+    "1",
+    "--port",
+    "8792",
+    "--host",
+    "127.0.0.1",
+    "--no-webui"
+   ],
+   "points": [
+    {
+     "rate": 0.01,
+     "n": 1,
+     "n_ok": 1,
+     "n_err": 0,
+     "errors": [],
+     "wall_s": 105.568,
+     "ttft_p50_s": 2.702500500003225,
+     "ttft_p95_s": 2.702500500003225,
+     "ttft_max_s": 2.702500500003225,
+     "itl_p50_s": 0.09220919032245987,
+     "itl_p95_s": 0.09220919032245987,
+     "throughput_tok_s": 0.3031233440999128,
+     "achieved_rps": 0.009472604503122276,
+     "goodput_rps": 0.0,
+     "slo_ok_frac": 0.0,
+     "offered_rps": 0.01,
+     "stable": true,
+     "requests": [
+      {
+       "ok": true,
+       "ttft_s": 2.702500500003225,
+       "e2e_s": 5.561957500001881,
+       "prompt_n": 41,
+       "cache_n": 2986
+      }
+     ]
+    },
+    {
+     "rate": 0.02,
+     "n": 1,
+     "n_ok": 1,
+     "n_err": 0,
+     "errors": [],
+     "wall_s": 52.619,
+     "ttft_p50_s": 0.13846019999618875,
+     "ttft_p95_s": 0.13846019999618875,
+     "ttft_max_s": 0.13846019999618875,
+     "itl_p50_s": 0.07962281290336602,
+     "itl_p95_s": 0.07962281290336602,
+     "throughput_tok_s": 0.6081456021592794,
+     "achieved_rps": 0.01900455006747748,
+     "goodput_rps": 0.01900455006747748,
+     "slo_ok_frac": 1.0,
+     "offered_rps": 0.02,
+     "stable": true,
+     "requests": [
+      {
+       "ok": true,
+       "ttft_s": 0.13846019999618875,
+       "e2e_s": 2.6075627999962308,
+       "prompt_n": 1,
+       "cache_n": 3026
+      }
+     ]
+    },
+    {
+     "rate": 0.04,
+     "n": 1,
+     "n_ok": 1,
+     "n_err": 0,
+     "errors": [],
+     "wall_s": 27.586,
+     "ttft_p50_s": 0.07415149999724235,
+     "ttft_p95_s": 0.07415149999724235,
+     "ttft_max_s": 0.07415149999724235,
+     "itl_p50_s": 0.08089063548405032,
+     "itl_p95_s": 0.08089063548405032,
+     "throughput_tok_s": 1.1600012235114494,
+     "achieved_rps": 0.036250038234732794,
+     "goodput_rps": 0.036250038234732794,
+     "slo_ok_frac": 1.0,
+     "offered_rps": 0.04,
+     "stable": true,
+     "requests": [
+      {
+       "ok": true,
+       "ttft_s": 0.07415149999724235,
+       "e2e_s": 2.582311500002106,
+       "prompt_n": 1,
+       "cache_n": 3026
+      }
+     ]
+    },
+    {
+     "rate": 0.08,
+     "n": 1,
+     "n_ok": 1,
+     "n_err": 0,
+     "errors": [],
+     "wall_s": 14.98,
+     "ttft_p50_s": 0.11082729999907315,
+     "ttft_p95_s": 0.11082729999907315,
+     "ttft_max_s": 0.11082729999907315,
+     "itl_p50_s": 0.07605976451609862,
+     "itl_p95_s": 0.07605976451609862,
+     "throughput_tok_s": 2.1361754863354316,
+     "achieved_rps": 0.06675548394798224,
+     "goodput_rps": 0.06675548394798224,
+     "slo_ok_frac": 1.0,
+     "offered_rps": 0.08,
+     "stable": true,
+     "requests": [
+      {
+       "ok": true,
+       "ttft_s": 0.11082729999907315,
+       "e2e_s": 2.469297900002857,
+       "prompt_n": 1,
+       "cache_n": 3026
+      }
+     ]
+    }
+   ],
+   "knee_rate": null
+  },
+  {
+   "np": 2,
+   "ctx": 8192,
+   "argv": [
+    "D:\\Coding\\AI20K\\K5-L3L4-Track2-DAY22-hulk0609-Model-Serving\\runtime\\llama-cpu\\llama-server.EXE",
+    "-m",
+    "models/Qwen3-0.6B-Q8_0.gguf",
+    "-c",
+    "8192",
+    "-np",
+    "2",
+    "--port",
+    "8792",
+    "--host",
+    "127.0.0.1",
+    "--no-webui"
+   ],
+   "points": [
+    {
+     "rate": 0.01,
+     "n": 1,
+     "n_ok": 1,
+     "n_err": 0,
+     "errors": [],
+     "wall_s": 104.635,
+     "ttft_p50_s": 2.308413799997652,
+     "ttft_p95_s": 2.308413799997652,
+     "ttft_max_s": 2.308413799997652,
+     "itl_p50_s": 0.07479540645163657,
+     "itl_p95_s": 0.07479540645163657,
+     "throughput_tok_s": 0.3058237668218622,
+     "achieved_rps": 0.009556992713183193,
+     "goodput_rps": 0.0,
+     "slo_ok_frac": 0.0,
+     "offered_rps": 0.01,
+     "stable": true,
+     "requests": [
+      {
+       "ok": true,
+       "ttft_s": 2.308413799997652,
+       "e2e_s": 4.627923299995018,
+       "prompt_n": 41,
+       "cache_n": 2986
+      }
+     ]
+    },
+    {
+     "rate": 0.02,
+     "n": 1,
+     "n_ok": 1,
+     "n_err": 0,
+     "errors": [],
+     "wall_s": 52.519,
+     "ttft_p50_s": 0.07323100000212435,
+     "ttft_p95_s": 0.07323100000212435,
+     "ttft_max_s": 0.07323100000212435,
+     "itl_p50_s": 0.07865214193542112,
+     "itl_p95_s": 0.07865214193542112,
+     "throughput_tok_s": 0.6093067315243836,
+     "achieved_rps": 0.01904083536013699,
+     "goodput_rps": 0.01904083536013699,
+     "slo_ok_frac": 1.0,
+     "offered_rps": 0.02,
+     "stable": true,
+     "requests": [
+      {
+       "ok": true,
+       "ttft_s": 0.07323100000212435,
+       "e2e_s": 2.512210299995786,
+       "prompt_n": 1,
+       "cache_n": 3026
+      }
+     ]
+    },
+    {
+     "rate": 0.04,
+     "n": 1,
+     "n_ok": 1,
+     "n_err": 0,
+     "errors": [],
+     "wall_s": 27.273,
+     "ttft_p50_s": 0.07857719999446999,
+     "ttft_p95_s": 0.07857719999446999,
+     "ttft_max_s": 0.07857719999446999,
+     "itl_p50_s": 0.07054472580644107,
+     "itl_p95_s": 0.07054472580644107,
+     "throughput_tok_s": 1.1733053726841318,
+     "achieved_rps": 0.03666579289637912,
+     "goodput_rps": 0.03666579289637912,
+     "slo_ok_frac": 1.0,
+     "offered_rps": 0.04,
+     "stable": true,
+     "requests": [
+      {
+       "ok": true,
+       "ttft_s": 0.07857719999446999,
+       "e2e_s": 2.2662872999935644,
+       "prompt_n": 1,
+       "cache_n": 3026
+      }
+     ]
+    },
+    {
+     "rate": 0.08,
+     "n": 1,
+     "n_ok": 1,
+     "n_err": 0,
+     "errors": [],
+     "wall_s": 14.789,
+     "ttft_p50_s": 0.07931190000090282,
+     "ttft_p95_s": 0.07931190000090282,
+     "ttft_max_s": 0.07931190000090282,
+     "itl_p50_s": 0.0707750516127318,
+     "itl_p95_s": 0.0707750516127318,
+     "throughput_tok_s": 2.1637336760831074,
+     "achieved_rps": 0.0676166773775971,
+     "goodput_rps": 0.0676166773775971,
+     "slo_ok_frac": 1.0,
+     "offered_rps": 0.08,
+     "stable": true,
+     "requests": [
+      {
+       "ok": true,
+       "ttft_s": 0.07931190000090282,
+       "e2e_s": 2.2741595999978017,
+       "prompt_n": 1,
+       "cache_n": 3026
+      }
+     ]
+    }
+   ],
+   "knee_rate": null
+  }
+ ]
+}

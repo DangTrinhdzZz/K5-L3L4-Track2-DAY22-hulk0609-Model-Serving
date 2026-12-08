@@ -1,6 +1,6 @@
 {
- "max_mean_kld": null,
- "min_same_top_pct": null,
- "max_vi_drop_pts": null,
- "why": ""
+ "max_mean_kld": 0.05,
+ "min_same_top_pct": 90,
+ "max_vi_drop_pts": 5,
+ "why": "Ngưỡng đặt trước khi đo để giới hạn sai khác phân phối, bảo toàn token đầu và giới hạn suy giảm điểm tiếng Việt; đây là ngưỡng kỹ thuật đề xuất theo README, cần người học xác nhận nếu yêu cầu phản ánh quyết định cá nhân."
 }
